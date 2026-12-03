@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /media.php?
+Disallow: /panier.php
+Disallow: /commande.php
+Disallow: /confirmation.php
+Disallow: /compte.php
+Disallow: /suivi.php
+
+Sitemap: /sitemap.php
